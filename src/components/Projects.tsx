@@ -32,25 +32,26 @@ export default function Projects() {
             {/* Right: Details */}
             <div className="flex flex-col justify-center p-10 md:p-14">
               <div className="mb-4 inline-flex w-fit items-center rounded-full bg-green-50 px-3 py-1 text-xs font-semibold text-green-700">
-                Launching March 2026
+                Live now
               </div>
               <h3 className="mb-4 text-2xl font-bold text-foreground">
                 AI-Powered Personalized Storybooks
               </h3>
               <p className="mb-6 text-muted leading-relaxed">
-                DecodiVerse creates illustrated storybooks where every word is
-                matched to a child&apos;s phonics level. Built on the Science of
-                Reading, it generates complete 10-page stories with
-                illustrations in under two minutes — ensuring children only
-                encounter words they can actually decode.
+                DecodiVerse makes illustrated decodable storybooks, built from
+                the phonics patterns a child is learning plus a few common
+                tricky words (like <em>the</em>, <em>said</em> and{" "}
+                <em>was</em>). Each story is checked word by word against the
+                child&apos;s level and comes with a parent reading guide. Built
+                on the Science of Reading.
               </p>
 
               <div className="mb-8 space-y-3">
                 {[
-                  "Phonics-validated vocabulary (K through Grade 3)",
-                  "8 art styles including watercolor, comic, and pixel art",
-                  "Downloadable PDFs with parent & teacher reading guides",
-                  "Multiple content safety layers — safe by design",
+                  "13 phonics steps from Kindergarten to Grade 2",
+                  "8 art styles, including watercolor, collage and claymation",
+                  "Printable PDFs with a parent reading guide",
+                  "A safety check on every story before you see it",
                 ].map((feature) => (
                   <div key={feature} className="flex items-start gap-3">
                     <svg
